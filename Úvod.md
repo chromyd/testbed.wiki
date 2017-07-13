@@ -6,4 +6,4 @@ to je teprve věda!
 
 - jedna
 - dva
-- tri
+- tři
