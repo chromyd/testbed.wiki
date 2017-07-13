@@ -1,3 +1,4 @@
 # Rychlý přehled destinací pro :heart:
-- [P2](P2)
-- [Yet another home](Home)
+- :airplane: [Island](P2)
+- :oncoming_automobile: [Slovensko]()
+- :bullettrain_side: [Yet another home](Home)
