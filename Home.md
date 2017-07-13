@@ -4,6 +4,6 @@ Formátování,
 
 to je teprve věda!
 
-- [ ] jedna
-- [x] dva
-- [ ] tri
+- jedna
+- dva
+- tri
